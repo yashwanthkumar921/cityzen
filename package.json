@@ -1,0 +1,13 @@
+{
+  "name": "cityzen",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "web": "npm --prefix ./apps/web/web run dev",
+    "admin": "npm --prefix ./apps/admin run dev",
+    "backend": "npm --prefix ./packages/backend run dev"
+  },
+  "dependencies": {
+    "cityzen": "file:"
+  }
+}
